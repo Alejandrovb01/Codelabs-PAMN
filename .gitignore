@@ -1,0 +1,21 @@
+# Android Studio
+.idea
+.iml
+.iws
+
+# Gradle
+.gradle
+gradle
+gradlew
+gradlew.bat
+
+# Build
+build
+build
+
+# Local config
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
